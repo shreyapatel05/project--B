@@ -1,10 +1,11 @@
 export default function PythonDocsPage() {
   return (
-    <div className="container mx-auto min-h-[60vh] py-20 text-center flex flex-col items-center justify-center">
-      <h1 className="font-headline text-5xl font-bold">Python Documentation</h1>
-      <p className="mt-4 text-lg text-muted-foreground">
-        Content for Python docs will be here.
+    <div>
+      <h1 className="font-headline text-4xl font-bold mb-6">Welcome to Python Documentation</h1>
+      <p className="mb-4 text-lg text-muted-foreground">
+        Select a topic from the sidebar to get started.
       </p>
     </div>
-  );
+  )
 }
+
